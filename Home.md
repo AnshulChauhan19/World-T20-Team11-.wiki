@@ -1,6 +1,6 @@
-<div style="border: 2px solid black; padding: 15px; border-radius: 5px; background-color: #f9f9f9;">
+<div style="border: 2px solid black; text-align: center; padding: 15px; border-radius: 5px; background-color: #f9f9f9;">
   <h1 style="text-align: center;">ICC Men's T20-Cricket World Cup 2022 Data Analytics</h1>
-  <p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/ICC%20Men%E2%80%99s%20T20.jpg" alt="Placeholder Image">
+  <p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/JOIN.jpg" alt="Placeholder Image">
   </p>
   <ul>
 
@@ -48,12 +48,37 @@ The transformed data was then modeled to create relationships between different 
 ## DAX Expressions:
 Data Analysis Expressions (DAX) were utilized to create calculated columns and measures to enhance the data analysis capabilities within Power BI.
 
-Example DAX Expression:
+Some of the Measures used in visualization are:
 
-> * Runs Scored = SUM(Batting[Runs])
-> * Wickets Taken = SUM(Bowling[Wickets])
-> * Sixes Hit = SUM(Batting[Sixes])
+* Total Runs = SUM(t20_batting_summary[runs])
 
+* Total Innings Batted =COUNT(t20_batting_summary[matchID])
+
+* Total Innings Dismissed = SUM(t20_batting_summary[Out])
+
+* Batting Avg = DIVIDE([Total Runs],[Total Innings Dismissed],0)
+
+* Total balls faced =SUM(t20_batting_summary[balls])
+
+* Strike rate = DIVIDE([Total Runs],[total balls faced],0)*100
+
+* Batting Possition = ROUNDUP(AVERAGE(t20_batting_summary[battingPos]),0)
+
+* Boundary % = DIVIDE(SUM(t20_batting_summary[Boundary runs]),[Total Runs],0)*100
+
+* Avg. balls faced =  AVERAGE(t20_batting_summary[balls])
+
+* wickets = SUM(t20_bowling_summary[wickets])
+
+* Balls Bowled = SUM(t20_bowling_summary[balls])
+
+* Runs Conced = SUM(t20_bowling_summary[runs])
+
+* Economy = DIVIDE([Runs Conced],([Balls Bowled]/6),0)
+
+* Bowling Strike Rate =DIVIDE([Balls Bowled],[wickets],0)
+
+* Bowling Avrage = DIVIDE([Runs Conced],[wickets],0)
 
 
 ## Visual Report:
@@ -61,24 +86,32 @@ The visual analysis was performed using Microsoft Power BI Desktop, creating var
 
 ## Player Analysis
 ## Openers:
-![Alt text](https:C:\Users\HP\Pictures\T20 WC TEAM 11\Openers.png)
-<p><img src="https: C:\Users\HP\Pictures\T20 WC TEAM 11\Openers" alt="Placeholder Image">
+<p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/Openers.PNG" alt="Placeholder Image">
   </p>
+
 ## Middle Order:
-<p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/ICC%20Men%E2%80%99s%20T20.jpg" alt="Placeholder Image">
+<p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/Mid%20Order.PNG" alt="Placeholder Image">
   </p>
+
 ## Finishers:
-<p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/ICC%20Men%E2%80%99s%20T20.jpg" alt="Placeholder Image">
+<p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/Finisher.PNG" alt="Placeholder Image">
   </p>
+
 ## All Rounders:
-<p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/ICC%20Men%E2%80%99s%20T20.jpg" alt="Placeholder Image">
+<p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/All%20Rounder.PNG" alt="Placeholder Image">
   </p>
+
 ## Bowlers:
-<p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/ICC%20Men%E2%80%99s%20T20.jpg" alt="Placeholder Image">
+<p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/Fast%20Bowler.PNG" alt="Placeholder Image">
   </p>
+
 ## Best XI Players:
-<p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/ICC%20Men%E2%80%99s%20T20.jpg" alt="Placeholder Image">
+<p><img src="https://github.com/AnshulChauhan19/World-T20-Team11-/blob/main/Team%2011.PNG" alt="Placeholder Image">
   </p>
+
+
+
+
 
 
 ## Tools and Libraries:
@@ -93,13 +126,12 @@ The visual analysis was performed using Microsoft Power BI Desktop, creating var
 
 
 ## References:
-[Codebasics Courses](https://github.com/AnshulChauhan19/World-T20-Team11-/wiki/_new#references)
-[ICC Men's T20 World Cup 2022 Official Site](https://github.com/AnshulChauhan19/World-T20-Team11-/wiki/_new#references)
-[ESPN Cricinfo Match Results](https://github.com/AnshulChauhan19/World-T20-Team11-/wiki/_new#references)
-[ESPN Cricinfo Scorecard](https://github.com/AnshulChauhan19/World-T20-Team11-/wiki/_new#references)
-[Bright Data Collector](https://github.com/AnshulChauhan19/World-T20-Team11-/wiki/_new#references)
+* [Codebasics Courses](https://github.com/AnshulChauhan19/World-T20-Team11-/wiki/_new#references)
+* [ICC Men's T20 World Cup 2022 Official Site](https://github.com/AnshulChauhan19/World-T20-Team11-/wiki/_new#references)
+* [ESPN Cricinfo Match Results](https://github.com/AnshulChauhan19/World-T20-Team11-/wiki/_new#references)
+* [ESPN Cricinfo Scorecard](https://github.com/AnshulChauhan19/World-T20-Team11-/wiki/_new#references)
+* [Bright Data Collector](https://github.com/AnshulChauhan19/World-T20-Team11-/wiki/_new#references)
 
 
   </ul>
-  <p>Another paragraph with some <strong>bold text</strong> and <em>italic text</em>.</p>
-</div>
+  </div>
